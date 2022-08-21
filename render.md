@@ -1,6 +1,4 @@
-# render
-
-## RawQuad
+# RawQuad
 
 `RawQuad`的目的是将`BakedQuad`变为方便操作的格式，然后再还原为BakedQuad以进行渲染。
 
