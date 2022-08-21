@@ -1,0 +1,20 @@
+# render
+
+## RawQuad
+
+`RawQuad`的目的是将`BakedQuad`变为方便操作的格式，然后再还原为BakedQuad以进行渲染。
+
+目前只支持`DefaultVertexFormat.BLOCK`格式的`BakedQuad`。
+
+>`void shrink(float fromUp, float fromDown, float fromLeft, float fromRight)`
+>
+>以`fromDown`为例，对原来的四边形进行如图方式的裁剪。
+>
+><img src="https://user-images.githubusercontent.com/57312492/185779865-a9a0b8e7-16d4-44f8-a20f-f727cbffded8.png" width="20%">
+>
+>在`extinguish.blockentites.ExtinguisherBracketBuiltinEntity.calculateDisguiseModel()`查看使用例。
+
+> `BakedQuad bake()`
+>
+> 需要的操作完成后导出BakedQuad。
+
