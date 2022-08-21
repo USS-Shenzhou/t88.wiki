@@ -6,4 +6,4 @@
 
 # Welcome aboard the USS Vancouver!
 
-You can check all features here. Features are sorted by packages on the left.
+You can check all features here. Features are sorted by packages on the sidebar.
