@@ -16,5 +16,5 @@
 >
 > 需要的操作完成后导出BakedQuad。
 
-当你需要渲染导出的BakedQuad时，建议使用`ModelBlockRenderer.tesselateWithAO(...)`。其他方法可能会导致不正确的光照或阴影。
+当你需要渲染导出的BakedQuad时，一般情况下建议使用`ModelBlockRenderer.tesselateWithAO(...)`。其他方法可能会导致不正确的光照或阴影。
 
