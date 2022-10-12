@@ -32,8 +32,9 @@ A：继承`TPanel`即可。
 
 ## 结构图
 
-这是一张T88的GUI类结构图。不保证即时性和完整性。
+这是一张T88的GUI类结构图,在新标签页打开以放大查看。不保证即时性和完整性。
 
+![image](https://user-images.githubusercontent.com/57312492/195380891-4db4c83d-440f-426f-b58b-ee3d8eaab819.png)
 
 
 
