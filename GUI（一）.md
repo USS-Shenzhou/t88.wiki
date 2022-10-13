@@ -34,10 +34,9 @@ A：继承`TPanel`即可。
 
 ## 结构图
 
-这是一张T88的GUI类结构图。不保证即时性和完整性。
+这是一张T88的GUI类结构图,在新标签页打开以放大查看。不保证即时性和完整性。
 
-
-
+![image](https://user-images.githubusercontent.com/57312492/195476649-0265719a-4417-435c-888c-7d4d69c3b092.png)
 
 
 ## TWidget
