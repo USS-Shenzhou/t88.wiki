@@ -26,9 +26,22 @@ A：继承`TPanel`即可。
 
 如果要使用tick方法，请使用`tickT()`方法。T88中与原版重名的方法均在后面加`T`。
 
->请注意，在正常情况下，重写`layout()`、`tickT()`、`render(PoseStack...)`之后，在方法末尾调用超类的相应方法。
+>请注意，在正常情况下，重写`layout()`、`tickT()`、`render(PoseStack...)`之后，你应该在方法末尾调用超类的相应方法。即
+>
+>```java
+>@Override
+>public void layout() {
+>child.setBounds...
+>...
+>super.layout();
+>}
+>```
 
 ---
+
+Q：懒得写触发，有什么方便的办法快捷地可以在游戏中查看我写的Screen吗？
+
+A：在启动时指定property`t88.test_screen_override`的值为你所写的Screen的名称，进入游戏后按`ctrl+T`，T88会简单地使用`Class.forName`来查找你的Screen并尝试实例化一个，让MC显示它。
 
 
 
@@ -39,11 +52,14 @@ A：继承`TPanel`即可。
 ![image](https://user-images.githubusercontent.com/57312492/195476649-0265719a-4417-435c-888c-7d4d69c3b092.png)
 
 
+
+以下是基础组件的介绍。
+
 ## TWidget
 
 `TWidget`是整个T88的基础。
 
-由于重名的缘故，对`visible`的getter和setter为`isVisibleT()`和`setVisibleT(boolean visible)`。
+由于重名的缘故，对变量`visible`的getter和setter为`isVisibleT()`和`setVisibleT(boolean visible)`。
 
 > ```java
 > void setBounds(int x, int y, int width, int height)
@@ -282,7 +298,7 @@ A：继承`TPanel`即可。
 
 
 
-## TButton extends Button
+## TButton
 
 按钮。原版Button的T88封装。
 
@@ -429,29 +445,21 @@ A：继承`TPanel`即可。
 
 
 
+## TImage
+
+展示一张图片。构造函数中填入图片路径即可。
+
+> ```java
+> public void setImageFit(ImageFit imageFit)
+> ```
+>
+> 指定图片展示时的契合方式。提供`FILL`填充、`FIT`适应、`STRETCH`拉伸和`TILE`平铺。参考桌面壁纸设置方式。默认为`FILL`填充。
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+>```java
+>public void setScale(float scale)
+>```
+>
+>指定图片的大小缩放。仅推荐在`TILE`模式下使用。默认值为1。
 
